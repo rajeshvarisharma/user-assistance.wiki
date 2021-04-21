@@ -1,1 +1,1 @@
-Welcome to the user-assistance wiki!
+# Welcome to the user-assistance wiki!
